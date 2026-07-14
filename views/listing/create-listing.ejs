@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/listings" method="post">
+        <label for="streetAddress">Street Address:</label>
+        <input name="streetAddress" id="streetAddress" type="text">
+
+        <label for="city">City:</label>
+        <input name="city" id="city" type="text">
+
+        <label for="price">Price:</label>
+        <input name="price" id="price" type="number">
+
+        <label for="size">Size:</label>
+        <input name="size" id="size" type="number">
+
+        <select name="owner" id="">
+            <% for(let oneUser of user){ %>
+                <option value="<%= oneUser._id%>"><%= oneUser.username %></option>
+           <% } %>
+        </select>
+
+        <button>Create</button>
+    </form>
+</body>
+</html>

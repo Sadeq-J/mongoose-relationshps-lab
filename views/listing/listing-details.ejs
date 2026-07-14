@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Listing Details</h1>
+
+    <p>Owner: <%= listing.owner.username %></p>
+    <p>City: <%= listing.city %></p>
+    <p>Address: <%= listing.streetAddress %></p>
+    <p>Price: <%= listing.price %></p>
+    <p>Size: <%= listing.size %></p>
+    
+    
+    <form action="/listings/<%= listing._id %>/?_method=DELETE" method="post">
+        <button>Delete listing</button>
+    </form> 
+</body>
+</html>

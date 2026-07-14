@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>All Listing</h1>
+
+    <% for(oneListing of listings){ %>
+        <dev>
+            <p><%= oneListing.owner.username %></p>
+            <p><%= oneListing.city %></p>
+            <form action="/listings/<%=oneListing._id%>" method="get">
+                <button>For Details</button>
+            </form>
+        </dev>
+    <% } %>
+</body>
+</html>
